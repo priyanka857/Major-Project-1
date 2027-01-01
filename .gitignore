@@ -1,0 +1,32 @@
+# Python / Virtual environments
+backend/myenv/
+myenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.local
+.env.*.local
+backend/ecommerce/project/.env
+
+# Local SQLite database (production uses Neon Postgres)
+backend/ecommerce/project/db.sqlite3
+
+# Django collected static files (generated on Render by build.sh)
+backend/ecommerce/project/staticfiles/
+
+# Node / React
+frontend/app/node_modules/
+node_modules/
+frontend/app/build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

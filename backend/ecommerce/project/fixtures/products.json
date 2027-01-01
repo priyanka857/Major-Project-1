@@ -1,0 +1,1872 @@
+[
+{
+  "model": "app.product",
+  "pk": 1,
+  "fields": {
+    "user": null,
+    "name": "Luxury Leather Handbag",
+    "image": "products/handbag.png",
+    "brand": "Gucci",
+    "category": "Handbags",
+    "description": "Elegant leather handbag with gold-tone hardware and spacious interior.",
+    "price": "249.99",
+    "countInStock": 8,
+    "rating": "4.7",
+    "numReviews": 670,
+    "createdAt": "2025-08-10T10:36:33.428Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 2,
+  "fields": {
+    "user": null,
+    "name": "Matte Finish Lipstick - Cherry Red",
+    "image": "products/lipstick.jpg",
+    "brand": "MAC",
+    "category": "Cosmetics",
+    "description": "Long-lasting lipstick with a rich matte cherry red tone.",
+    "price": "19.99",
+    "countInStock": 100,
+    "rating": "4.5",
+    "numReviews": 450,
+    "createdAt": "2025-08-10T15:00:41.335Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 3,
+  "fields": {
+    "user": null,
+    "name": "Men's Running Shoes",
+    "image": "products/shoes.jpg",
+    "brand": "Nike",
+    "category": "Shoes",
+    "description": "Comfortable and durable shoes for everyday running and training.",
+    "price": "89.99",
+    "countInStock": 40,
+    "rating": "4.6",
+    "numReviews": 380,
+    "createdAt": "2025-08-10T15:10:39.735Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 4,
+  "fields": {
+    "user": null,
+    "name": "Smartwatch Series 7",
+    "image": "products/smartwatch.jpg",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "Advanced smartwatch with health tracking and customizable faces",
+    "price": "399.99",
+    "countInStock": 10,
+    "rating": "4.5",
+    "numReviews": 610,
+    "createdAt": "2025-08-10T15:12:04.100Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 5,
+  "fields": {
+    "user": null,
+    "name": "Girls Floral Frock",
+    "image": "products/frock.png",
+    "brand": "Zara Kids",
+    "category": "Kids Fashion",
+    "description": "Beautiful floral frock for girls, perfect for parties and casual wear.",
+    "price": "29.99",
+    "countInStock": 75,
+    "rating": "4.4",
+    "numReviews": 610,
+    "createdAt": "2025-08-10T15:13:18.987Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 6,
+  "fields": {
+    "user": null,
+    "name": "Hydrating Face Cream",
+    "image": "products/facecream.jpg",
+    "brand": "Neutrogena",
+    "category": "Skincare",
+    "description": "Daily face moisturizer with hyaluronic acid for all skin types.",
+    "price": "14.99",
+    "countInStock": 149,
+    "rating": "4.3",
+    "numReviews": 430,
+    "createdAt": "2025-08-10T15:14:20.853Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 7,
+  "fields": {
+    "user": null,
+    "name": "Polarized Sunglasses for Women",
+    "image": "products/sunglases.png",
+    "brand": "Ray-Ban",
+    "category": "Accessories",
+    "description": "Stylish polarized sunglasses that block UV rays and reduce glare.",
+    "price": "129.99",
+    "countInStock": 35,
+    "rating": "4.7",
+    "numReviews": 500,
+    "createdAt": "2025-08-10T15:15:23.304Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 8,
+  "fields": {
+    "user": null,
+    "name": "iPhone 14 Pro Max",
+    "image": "products/electric.png",
+    "brand": "Apple",
+    "category": "Phones",
+    "description": "Apple's latest iPhone with A16 Bionic chip and ProMotion display",
+    "price": "1199.99",
+    "countInStock": 15,
+    "rating": "4.8",
+    "numReviews": 1200,
+    "createdAt": "2025-08-10T15:16:23.215Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 14,
+  "fields": {
+    "user": 4,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "image": "products/headphones.jpg",
+    "brand": "Sony",
+    "category": "Electronics",
+    "description": "Immersive wireless over-ear headphones with active noise cancellation, plush memory-foam ear cushions, and up to 30 hours of battery life.",
+    "price": "299.99",
+    "countInStock": 24,
+    "rating": "4.8",
+    "numReviews": 64,
+    "createdAt": "2026-12-24T13:07:26.460Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 15,
+  "fields": {
+    "user": 4,
+    "name": "Minimalist Ceramic Coffee Mug Set",
+    "image": "products/mug_set.jpg",
+    "brand": "IKEA",
+    "category": "Home & Living",
+    "description": "Set of 2 handcrafted matte white ceramic coffee mugs with subtle teal rim accents. Microwave and dishwasher safe.",
+    "price": "24.99",
+    "countInStock": 60,
+    "rating": "4.7",
+    "numReviews": 29,
+    "createdAt": "2026-12-24T13:07:26.468Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 16,
+  "fields": {
+    "user": 4,
+    "name": "Signature Floral Eau de Parfum",
+    "image": "products/perfume.jpg",
+    "brand": "Dior",
+    "category": "Fragrance",
+    "description": "Elegant long-lasting floral amber fragrance in a minimalist glass flacon. Ideal for everyday wear and special occasions.",
+    "price": "119.99",
+    "countInStock": 18,
+    "rating": "4.9",
+    "numReviews": 52,
+    "createdAt": "2026-12-24T13:07:26.475Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 17,
+  "fields": {
+    "user": 4,
+    "name": "Stainless Steel Insulated Bottle",
+    "image": "products/water_bottle.jpg",
+    "brand": "Hydro Flask",
+    "category": "Home & Living",
+    "description": "Double-wall vacuum-insulated stainless steel bottle keeps drinks cold for 24 hours or hot for 12 hours. Leak-proof cap and BPA-free matte finish.",
+    "price": "34.99",
+    "countInStock": 55,
+    "rating": "4.7",
+    "numReviews": 46,
+    "createdAt": "2026-12-24T13:14:17.918Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 18,
+  "fields": {
+    "user": 4,
+    "name": "Classic Indigo Denim Jacket",
+    "image": "products/denim_jacket.jpg",
+    "brand": "Levis",
+    "category": "Fashion",
+    "description": "Timeless button-front indigo denim jacket crafted from breathable cotton twill with dual chest pockets and tailored comfort fit.",
+    "price": "79.99",
+    "countInStock": 32,
+    "rating": "4.6",
+    "numReviews": 41,
+    "createdAt": "2026-12-24T13:14:27.467Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 19,
+  "fields": {
+    "user": 4,
+    "name": "Black Sun Glasses",
+    "image": "products/uniq_p19_r154.webp",
+    "brand": "Fashion Shades",
+    "category": "Accessories",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "price": "29.99",
+    "countInStock": 60,
+    "rating": "4.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.684Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 20,
+  "fields": {
+    "user": 4,
+    "name": "Classic Sun Glasses",
+    "image": "products/uniq_p20_r155.webp",
+    "brand": "Fashion Shades",
+    "category": "Accessories",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "price": "24.99",
+    "countInStock": 1,
+    "rating": "3.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.707Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 21,
+  "fields": {
+    "user": 4,
+    "name": "Green and Black Glasses",
+    "image": "products/uniq_p21_r156.webp",
+    "brand": "Fashion Shades",
+    "category": "Accessories",
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "price": "34.99",
+    "countInStock": 24,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.731Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 22,
+  "fields": {
+    "user": 4,
+    "name": "Party Glasses",
+    "image": "products/uniq_p22_r157.webp",
+    "brand": "Fashion Fun",
+    "category": "Accessories",
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "price": "19.99",
+    "countInStock": 86,
+    "rating": "2.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.742Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 23,
+  "fields": {
+    "user": 4,
+    "name": "Sunglasses",
+    "image": "products/uniq_p23_r158.webp",
+    "brand": "Fashion Shades",
+    "category": "Accessories",
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "price": "22.99",
+    "countInStock": 27,
+    "rating": "3.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.786Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 24,
+  "fields": {
+    "user": 4,
+    "name": "Green Crystal Earring",
+    "image": "products/uniq_p24_r182.webp",
+    "brand": "Womens Jewellery",
+    "category": "Accessories",
+    "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+    "price": "29.99",
+    "countInStock": 54,
+    "rating": "4.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.800Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 25,
+  "fields": {
+    "user": 4,
+    "name": "Green Oval Earring",
+    "image": "products/uniq_p25_r183.webp",
+    "brand": "Womens Jewellery",
+    "category": "Accessories",
+    "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+    "price": "24.99",
+    "countInStock": 73,
+    "rating": "3.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.811Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 26,
+  "fields": {
+    "user": 4,
+    "name": "Tropical Earring",
+    "image": "products/uniq_p26_r184.webp",
+    "brand": "Womens Jewellery",
+    "category": "Accessories",
+    "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+    "price": "19.99",
+    "countInStock": 1,
+    "rating": "4.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.820Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 27,
+  "fields": {
+    "user": 4,
+    "name": "Brown Leather Belt Watch",
+    "image": "products/uniq_p27_r93.webp",
+    "brand": "Fashion Timepieces",
+    "category": "Accessories",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "price": "89.99",
+    "countInStock": 32,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.852Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 28,
+  "fields": {
+    "user": 4,
+    "name": "Essence Mascara Lash Princess",
+    "image": "products/uniq_p28_r1.webp",
+    "brand": "Essence",
+    "category": "Cosmetics",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "price": "9.99",
+    "countInStock": 99,
+    "rating": "2.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.875Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 29,
+  "fields": {
+    "user": 4,
+    "name": "Eyeshadow Palette with Mirror",
+    "image": "products/uniq_p29_r2.webp",
+    "brand": "Glamour Beauty",
+    "category": "Cosmetics",
+    "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+    "price": "19.99",
+    "countInStock": 34,
+    "rating": "2.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.902Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 30,
+  "fields": {
+    "user": 4,
+    "name": "Powder Canister",
+    "image": "products/uniq_p30_r3.webp",
+    "brand": "Velvet Touch",
+    "category": "Cosmetics",
+    "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+    "price": "14.99",
+    "countInStock": 89,
+    "rating": "4.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.917Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 31,
+  "fields": {
+    "user": 4,
+    "name": "Red Lipstick",
+    "image": "products/uniq_p31_r4.webp",
+    "brand": "Chic Cosmetics",
+    "category": "Cosmetics",
+    "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+    "price": "12.99",
+    "countInStock": 91,
+    "rating": "4.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.939Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 32,
+  "fields": {
+    "user": 4,
+    "name": "Red Nail Polish",
+    "image": "products/uniq_p32_r5.webp",
+    "brand": "Nail Couture",
+    "category": "Cosmetics",
+    "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+    "price": "8.99",
+    "countInStock": 79,
+    "rating": "4.3",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.968Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 33,
+  "fields": {
+    "user": 4,
+    "name": "Attitude Super Leaves Hand Soap",
+    "image": "products/uniq_p33_r118.webp",
+    "brand": "Attitude",
+    "category": "Skincare",
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "price": "8.99",
+    "countInStock": 94,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:02.992Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 34,
+  "fields": {
+    "user": 4,
+    "name": "Olay Ultra Moisture Shea Butter Body Wash",
+    "image": "products/uniq_p34_r119.webp",
+    "brand": "Olay",
+    "category": "Skincare",
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "price": "12.99",
+    "countInStock": 34,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.015Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 35,
+  "fields": {
+    "user": 4,
+    "name": "Vaseline Men Body and Face Lotion",
+    "image": "products/uniq_p35_r120.webp",
+    "brand": "Vaseline",
+    "category": "Skincare",
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "price": "9.99",
+    "countInStock": 95,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.036Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 36,
+  "fields": {
+    "user": 4,
+    "name": "Calvin Klein CK One",
+    "image": "products/uniq_p36_r6.webp",
+    "brand": "Calvin Klein",
+    "category": "Fragrance",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "price": "49.99",
+    "countInStock": 29,
+    "rating": "4.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.098Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 37,
+  "fields": {
+    "user": 4,
+    "name": "Amazon Echo Plus",
+    "image": "products/uniq_p37_r99.webp",
+    "brand": "Amazon",
+    "category": "Electronics",
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "price": "99.99",
+    "countInStock": 61,
+    "rating": "5.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.118Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 38,
+  "fields": {
+    "user": 4,
+    "name": "Apple Airpods",
+    "image": "products/uniq_p38_r100.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "price": "129.99",
+    "countInStock": 67,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.137Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 39,
+  "fields": {
+    "user": 4,
+    "name": "Apple AirPods Max Silver",
+    "image": "products/uniq_p39_r101.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "price": "549.99",
+    "countInStock": 59,
+    "rating": "3.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.158Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 40,
+  "fields": {
+    "user": 4,
+    "name": "Apple Airpower Wireless Charger",
+    "image": "products/uniq_p40_r102.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+    "price": "79.99",
+    "countInStock": 1,
+    "rating": "3.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.175Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 41,
+  "fields": {
+    "user": 4,
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "image": "products/uniq_p41_r103.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "price": "99.99",
+    "countInStock": 27,
+    "rating": "4.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.188Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 42,
+  "fields": {
+    "user": 4,
+    "name": "Apple iPhone Charger",
+    "image": "products/uniq_p42_r104.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "price": "19.99",
+    "countInStock": 31,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.201Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 43,
+  "fields": {
+    "user": 4,
+    "name": "Apple MagSafe Battery Pack",
+    "image": "products/uniq_p43_r105.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+    "price": "99.99",
+    "countInStock": 1,
+    "rating": "3.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.210Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 44,
+  "fields": {
+    "user": 4,
+    "name": "Apple Watch Series 4 Gold",
+    "image": "products/uniq_p44_r106.webp",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "price": "349.99",
+    "countInStock": 33,
+    "rating": "2.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.221Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 45,
+  "fields": {
+    "user": 4,
+    "name": "Blue & Black Check Shirt",
+    "image": "products/uniq_p45_r83.webp",
+    "brand": "Fashion Trends",
+    "category": "Fashion",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "price": "29.99",
+    "countInStock": 38,
+    "rating": "3.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.229Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 46,
+  "fields": {
+    "user": 4,
+    "name": "Gigabyte Aorus Men Tshirt",
+    "image": "products/uniq_p46_r84.webp",
+    "brand": "Gigabyte",
+    "category": "Fashion",
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+    "price": "24.99",
+    "countInStock": 90,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.239Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 47,
+  "fields": {
+    "user": 4,
+    "name": "Man Plaid Shirt",
+    "image": "products/uniq_p47_r85.webp",
+    "brand": "Classic Wear",
+    "category": "Fashion",
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+    "price": "34.99",
+    "countInStock": 82,
+    "rating": "3.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.249Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 48,
+  "fields": {
+    "user": 4,
+    "name": "Man Short Sleeve Shirt",
+    "image": "products/uniq_p48_r86.webp",
+    "brand": "Casual Comfort",
+    "category": "Fashion",
+    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+    "price": "19.99",
+    "countInStock": 2,
+    "rating": "2.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.273Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 49,
+  "fields": {
+    "user": 4,
+    "name": "Men Check Shirt",
+    "image": "products/uniq_p49_r87.webp",
+    "brand": "Urban Chic",
+    "category": "Fashion",
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+    "price": "27.99",
+    "countInStock": 95,
+    "rating": "2.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.283Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 50,
+  "fields": {
+    "user": 4,
+    "name": "Black Women's Gown",
+    "image": "products/uniq_p50_r177.webp",
+    "brand": "Womens Dresses",
+    "category": "Fashion",
+    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "price": "129.99",
+    "countInStock": 25,
+    "rating": "3.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.294Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 51,
+  "fields": {
+    "user": 4,
+    "name": "Corset Leather With Skirt",
+    "image": "products/uniq_p51_r178.webp",
+    "brand": "Womens Dresses",
+    "category": "Fashion",
+    "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+    "price": "89.99",
+    "countInStock": 30,
+    "rating": "3.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.335Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 52,
+  "fields": {
+    "user": 4,
+    "name": "Corset With Black Skirt",
+    "image": "products/uniq_p52_r179.webp",
+    "brand": "Womens Dresses",
+    "category": "Fashion",
+    "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+    "price": "79.99",
+    "countInStock": 33,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.387Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 53,
+  "fields": {
+    "user": 4,
+    "name": "Dress Pea",
+    "image": "products/uniq_p53_r180.webp",
+    "brand": "Womens Dresses",
+    "category": "Fashion",
+    "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+    "price": "49.99",
+    "countInStock": 6,
+    "rating": "4.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.405Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 54,
+  "fields": {
+    "user": 4,
+    "name": "Chanel Coco Noir Eau De",
+    "image": "products/uniq_p54_r7.webp",
+    "brand": "Chanel",
+    "category": "Fragrance",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "price": "129.99",
+    "countInStock": 58,
+    "rating": "4.3",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.422Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 55,
+  "fields": {
+    "user": 4,
+    "name": "Dior J'adore",
+    "image": "products/uniq_p55_r8.webp",
+    "brand": "Dior",
+    "category": "Fragrance",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "price": "89.99",
+    "countInStock": 98,
+    "rating": "3.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.447Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 56,
+  "fields": {
+    "user": 4,
+    "name": "Dolce Shine Eau de",
+    "image": "products/uniq_p56_r9.webp",
+    "brand": "Dolce & Gabbana",
+    "category": "Fragrance",
+    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+    "price": "69.99",
+    "countInStock": 4,
+    "rating": "4.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.460Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 57,
+  "fields": {
+    "user": 4,
+    "name": "Gucci Bloom Eau de",
+    "image": "products/uniq_p57_r10.webp",
+    "brand": "Gucci",
+    "category": "Fragrance",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "price": "79.99",
+    "countInStock": 91,
+    "rating": "2.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.476Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 58,
+  "fields": {
+    "user": 4,
+    "name": "Annibale Colombo Bed",
+    "image": "products/uniq_p58_r11.webp",
+    "brand": "Annibale Colombo",
+    "category": "Home & Living",
+    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+    "price": "1899.99",
+    "countInStock": 88,
+    "rating": "4.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.485Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 59,
+  "fields": {
+    "user": 4,
+    "name": "Annibale Colombo Sofa",
+    "image": "products/uniq_p59_r12.webp",
+    "brand": "Annibale Colombo",
+    "category": "Home & Living",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "price": "2499.99",
+    "countInStock": 60,
+    "rating": "3.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.494Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 60,
+  "fields": {
+    "user": 4,
+    "name": "Bedside Table African Cherry",
+    "image": "products/uniq_p60_r13.webp",
+    "brand": "Furniture Co.",
+    "category": "Home & Living",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+    "price": "299.99",
+    "countInStock": 64,
+    "rating": "2.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.502Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 61,
+  "fields": {
+    "user": 4,
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "image": "products/uniq_p61_r14.webp",
+    "brand": "Knoll",
+    "category": "Home & Living",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "price": "499.99",
+    "countInStock": 26,
+    "rating": "4.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.513Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 62,
+  "fields": {
+    "user": 4,
+    "name": "Wooden Bathroom Sink With Mirror",
+    "image": "products/uniq_p62_r15.webp",
+    "brand": "Bath Trends",
+    "category": "Home & Living",
+    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+    "price": "799.99",
+    "countInStock": 7,
+    "rating": "3.6",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.521Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 63,
+  "fields": {
+    "user": 4,
+    "name": "Blue Women's Handbag",
+    "image": "products/uniq_p63_r172.webp",
+    "brand": "Fashionista",
+    "category": "Handbags",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "price": "49.99",
+    "countInStock": 76,
+    "rating": "2.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.527Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 64,
+  "fields": {
+    "user": 4,
+    "name": "Heshe Women's Leather Bag",
+    "image": "products/uniq_p64_r173.webp",
+    "brand": "Heshe",
+    "category": "Handbags",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "price": "129.99",
+    "countInStock": 99,
+    "rating": "4.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.536Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 65,
+  "fields": {
+    "user": 4,
+    "name": "Prada Women Bag",
+    "image": "products/uniq_p65_r174.webp",
+    "brand": "Prada",
+    "category": "Handbags",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "price": "599.99",
+    "countInStock": 75,
+    "rating": "2.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.541Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 66,
+  "fields": {
+    "user": 4,
+    "name": "White Faux Leather Backpack",
+    "image": "products/uniq_p66_r175.webp",
+    "brand": "Urban Chic",
+    "category": "Handbags",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "price": "39.99",
+    "countInStock": 39,
+    "rating": "3.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.549Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 67,
+  "fields": {
+    "user": 4,
+    "name": "Women Handbag Black",
+    "image": "products/uniq_p67_r176.webp",
+    "brand": "Elegance Collection",
+    "category": "Handbags",
+    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "price": "59.99",
+    "countInStock": 11,
+    "rating": "2.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.557Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 68,
+  "fields": {
+    "user": 4,
+    "name": "Apple",
+    "image": "products/uniq_p68_r16.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+    "price": "1.99",
+    "countInStock": 8,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.565Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 69,
+  "fields": {
+    "user": 4,
+    "name": "Beef Steak",
+    "image": "products/uniq_p69_r17.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+    "price": "12.99",
+    "countInStock": 86,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.572Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 70,
+  "fields": {
+    "user": 4,
+    "name": "Cat Food",
+    "image": "products/uniq_p70_r18.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+    "price": "8.99",
+    "countInStock": 46,
+    "rating": "3.1",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.579Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 71,
+  "fields": {
+    "user": 4,
+    "name": "Chicken Meat",
+    "image": "products/uniq_p71_r19.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+    "price": "9.99",
+    "countInStock": 97,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.587Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 72,
+  "fields": {
+    "user": 4,
+    "name": "Decoration Swing",
+    "image": "products/uniq_p72_r43.webp",
+    "brand": "Home Decoration",
+    "category": "Home & Living",
+    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+    "price": "59.99",
+    "countInStock": 47,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.591Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 73,
+  "fields": {
+    "user": 4,
+    "name": "Family Tree Photo Frame",
+    "image": "products/uniq_p73_r44.webp",
+    "brand": "Home Decoration",
+    "category": "Home & Living",
+    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+    "price": "29.99",
+    "countInStock": 77,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.597Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 74,
+  "fields": {
+    "user": 4,
+    "name": "House Showpiece Plant",
+    "image": "products/uniq_p74_r45.webp",
+    "brand": "Home Decoration",
+    "category": "Home & Living",
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "price": "39.99",
+    "countInStock": 28,
+    "rating": "4.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.606Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 75,
+  "fields": {
+    "user": 4,
+    "name": "Plant Pot",
+    "image": "products/uniq_p75_r46.webp",
+    "brand": "Home Decoration",
+    "category": "Home & Living",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "price": "14.99",
+    "countInStock": 59,
+    "rating": "3.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.610Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 76,
+  "fields": {
+    "user": 4,
+    "name": "Table Lamp",
+    "image": "products/uniq_p76_r47.webp",
+    "brand": "Home Decoration",
+    "category": "Home & Living",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "price": "49.99",
+    "countInStock": 9,
+    "rating": "3.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.617Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 77,
+  "fields": {
+    "user": 4,
+    "name": "Bamboo Spatula",
+    "image": "products/uniq_p77_r48.webp",
+    "brand": "Kitchen Accessories",
+    "category": "Home & Living",
+    "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+    "price": "7.99",
+    "countInStock": 37,
+    "rating": "3.3",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.622Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 78,
+  "fields": {
+    "user": 4,
+    "name": "Black Aluminium Cup",
+    "image": "products/uniq_p78_r49.webp",
+    "brand": "Kitchen Accessories",
+    "category": "Home & Living",
+    "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+    "price": "5.99",
+    "countInStock": 75,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.630Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 79,
+  "fields": {
+    "user": 4,
+    "name": "Black Whisk",
+    "image": "products/uniq_p79_r50.webp",
+    "brand": "Kitchen Accessories",
+    "category": "Home & Living",
+    "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+    "price": "9.99",
+    "countInStock": 73,
+    "rating": "3.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.638Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 80,
+  "fields": {
+    "user": 4,
+    "name": "Blue Frock",
+    "image": "products/uniq_p80_r162.webp",
+    "brand": "Tops",
+    "category": "Kids Fashion",
+    "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+    "price": "29.99",
+    "countInStock": 52,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.644Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 81,
+  "fields": {
+    "user": 4,
+    "name": "Girl Summer Dress",
+    "image": "products/uniq_p81_r163.webp",
+    "brand": "Tops",
+    "category": "Kids Fashion",
+    "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+    "price": "19.99",
+    "countInStock": 43,
+    "rating": "4.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.651Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 82,
+  "fields": {
+    "user": 4,
+    "name": "Gray Dress",
+    "image": "products/uniq_p82_r164.webp",
+    "brand": "Tops",
+    "category": "Kids Fashion",
+    "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+    "price": "34.99",
+    "countInStock": 55,
+    "rating": "2.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.656Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 83,
+  "fields": {
+    "user": 4,
+    "name": "Short Frock",
+    "image": "products/uniq_p83_r165.webp",
+    "brand": "Tops",
+    "category": "Kids Fashion",
+    "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+    "price": "24.99",
+    "countInStock": 22,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.662Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 84,
+  "fields": {
+    "user": 4,
+    "name": "Tartan Dress",
+    "image": "products/uniq_p84_r166.webp",
+    "brand": "Tops",
+    "category": "Kids Fashion",
+    "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+    "price": "39.99",
+    "countInStock": 73,
+    "rating": "4.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.669Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 85,
+  "fields": {
+    "user": 4,
+    "name": "Marni Red & Black Suit",
+    "image": "products/uniq_p85_r181.webp",
+    "brand": "Womens Dresses",
+    "category": "Fashion",
+    "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+    "price": "179.99",
+    "countInStock": 62,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.673Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 86,
+  "fields": {
+    "user": 4,
+    "name": "Cooking Oil",
+    "image": "products/uniq_p86_r20.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+    "price": "4.99",
+    "countInStock": 10,
+    "rating": "4.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.678Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 87,
+  "fields": {
+    "user": 4,
+    "name": "Cucumber",
+    "image": "products/uniq_p87_r21.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+    "price": "1.49",
+    "countInStock": 84,
+    "rating": "4.1",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.687Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 88,
+  "fields": {
+    "user": 4,
+    "name": "Dog Food",
+    "image": "products/uniq_p88_r22.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+    "price": "10.99",
+    "countInStock": 71,
+    "rating": "4.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.693Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 89,
+  "fields": {
+    "user": 4,
+    "name": "iPhone 5s",
+    "image": "products/uniq_p89_r121.webp",
+    "brand": "Apple",
+    "category": "Phones",
+    "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+    "price": "199.99",
+    "countInStock": 25,
+    "rating": "2.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.699Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 90,
+  "fields": {
+    "user": 4,
+    "name": "iPhone 6",
+    "image": "products/uniq_p90_r122.webp",
+    "brand": "Apple",
+    "category": "Phones",
+    "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+    "price": "299.99",
+    "countInStock": 60,
+    "rating": "3.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.702Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 91,
+  "fields": {
+    "user": 4,
+    "name": "iPhone 13 Pro",
+    "image": "products/uniq_p91_r123.webp",
+    "brand": "Apple",
+    "category": "Phones",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "price": "1099.99",
+    "countInStock": 56,
+    "rating": "4.1",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.708Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 92,
+  "fields": {
+    "user": 4,
+    "name": "iPhone X",
+    "image": "products/uniq_p92_r124.webp",
+    "brand": "Apple",
+    "category": "Phones",
+    "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+    "price": "899.99",
+    "countInStock": 37,
+    "rating": "2.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.714Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 93,
+  "fields": {
+    "user": 4,
+    "name": "Oppo A57",
+    "image": "products/uniq_p93_r125.webp",
+    "brand": "Oppo",
+    "category": "Phones",
+    "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+    "price": "249.99",
+    "countInStock": 19,
+    "rating": "3.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.719Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 94,
+  "fields": {
+    "user": 4,
+    "name": "Oppo F19 Pro Plus",
+    "image": "products/uniq_p94_r126.webp",
+    "brand": "Oppo",
+    "category": "Phones",
+    "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+    "price": "399.99",
+    "countInStock": 78,
+    "rating": "3.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.727Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 95,
+  "fields": {
+    "user": 4,
+    "name": "Oppo K1",
+    "image": "products/uniq_p95_r127.webp",
+    "brand": "Oppo",
+    "category": "Phones",
+    "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+    "price": "299.99",
+    "countInStock": 55,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.734Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 96,
+  "fields": {
+    "user": 4,
+    "name": "Realme C35",
+    "image": "products/uniq_p96_r128.webp",
+    "brand": "Realme",
+    "category": "Phones",
+    "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+    "price": "149.99",
+    "countInStock": 48,
+    "rating": "4.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.741Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 97,
+  "fields": {
+    "user": 4,
+    "name": "Realme X",
+    "image": "products/uniq_p97_r129.webp",
+    "brand": "Realme",
+    "category": "Phones",
+    "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+    "price": "299.99",
+    "countInStock": 12,
+    "rating": "3.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.749Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 98,
+  "fields": {
+    "user": 4,
+    "name": "Nike Air Jordan 1 Red And Black",
+    "image": "products/uniq_p98_r88.webp",
+    "brand": "Nike",
+    "category": "Shoes",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "price": "149.99",
+    "countInStock": 7,
+    "rating": "4.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.756Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 99,
+  "fields": {
+    "user": 4,
+    "name": "Nike Baseball Cleats",
+    "image": "products/uniq_p99_r89.webp",
+    "brand": "Nike",
+    "category": "Shoes",
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "price": "79.99",
+    "countInStock": 12,
+    "rating": "3.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.763Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 100,
+  "fields": {
+    "user": 4,
+    "name": "Puma Future Rider Trainers",
+    "image": "products/uniq_p100_r90.webp",
+    "brand": "Puma",
+    "category": "Shoes",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "price": "89.99",
+    "countInStock": 90,
+    "rating": "4.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.769Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 101,
+  "fields": {
+    "user": 4,
+    "name": "Sports Sneakers Off White & Red",
+    "image": "products/uniq_p101_r91.webp",
+    "brand": "Off White",
+    "category": "Shoes",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "price": "119.99",
+    "countInStock": 17,
+    "rating": "4.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.776Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 102,
+  "fields": {
+    "user": 4,
+    "name": "Sports Sneakers Off White Red",
+    "image": "products/uniq_p102_r92.webp",
+    "brand": "Off White",
+    "category": "Shoes",
+    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+    "price": "109.99",
+    "countInStock": 62,
+    "rating": "4.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.786Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 103,
+  "fields": {
+    "user": 4,
+    "name": "Black & Brown Slipper",
+    "image": "products/uniq_p103_r185.webp",
+    "brand": "Comfort Trends",
+    "category": "Shoes",
+    "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+    "price": "19.99",
+    "countInStock": 3,
+    "rating": "2.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.794Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 104,
+  "fields": {
+    "user": 4,
+    "name": "Calvin Klein Heel Shoes",
+    "image": "products/uniq_p104_r186.webp",
+    "brand": "Calvin Klein",
+    "category": "Shoes",
+    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "price": "79.99",
+    "countInStock": 93,
+    "rating": "4.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.802Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 105,
+  "fields": {
+    "user": 4,
+    "name": "Golden Shoes Woman",
+    "image": "products/uniq_p105_r187.webp",
+    "brand": "Fashion Diva",
+    "category": "Shoes",
+    "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+    "price": "49.99",
+    "countInStock": 88,
+    "rating": "3.3",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.808Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 106,
+  "fields": {
+    "user": 4,
+    "name": "Pampi Shoes",
+    "image": "products/uniq_p106_r188.webp",
+    "brand": "Pampi",
+    "category": "Shoes",
+    "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+    "price": "29.99",
+    "countInStock": 49,
+    "rating": "3.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.825Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 107,
+  "fields": {
+    "user": 4,
+    "name": "Eggs",
+    "image": "products/uniq_p107_r23.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+    "price": "2.99",
+    "countInStock": 9,
+    "rating": "2.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.840Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 108,
+  "fields": {
+    "user": 4,
+    "name": "Fish Steak",
+    "image": "products/uniq_p108_r24.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+    "price": "14.99",
+    "countInStock": 74,
+    "rating": "3.8",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.852Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 109,
+  "fields": {
+    "user": 4,
+    "name": "Green Bell Pepper",
+    "image": "products/uniq_p109_r25.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+    "price": "1.29",
+    "countInStock": 33,
+    "rating": "3.2",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.873Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 110,
+  "fields": {
+    "user": 4,
+    "name": "Green Chili Pepper",
+    "image": "products/uniq_p110_r26.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+    "price": "0.99",
+    "countInStock": 3,
+    "rating": "3.7",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.885Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 111,
+  "fields": {
+    "user": 4,
+    "name": "Honey Jar",
+    "image": "products/uniq_p111_r27.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+    "price": "6.99",
+    "countInStock": 34,
+    "rating": "4.0",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.918Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 112,
+  "fields": {
+    "user": 4,
+    "name": "Ice Cream",
+    "image": "products/uniq_p112_r28.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+    "price": "5.49",
+    "countInStock": 27,
+    "rating": "3.4",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:03.970Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 113,
+  "fields": {
+    "user": 4,
+    "name": "Juice",
+    "image": "products/uniq_p113_r29.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+    "price": "3.99",
+    "countInStock": 50,
+    "rating": "3.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:04.007Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 114,
+  "fields": {
+    "user": 4,
+    "name": "Kiwi",
+    "image": "products/uniq_p114_r30.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+    "price": "2.49",
+    "countInStock": 99,
+    "rating": "4.9",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:04.025Z"
+  }
+},
+{
+  "model": "app.product",
+  "pk": 115,
+  "fields": {
+    "user": 4,
+    "name": "Lemon",
+    "image": "products/uniq_p115_r31.webp",
+    "brand": "Groceries",
+    "category": "Home & Living",
+    "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+    "price": "0.79",
+    "countInStock": 31,
+    "rating": "3.5",
+    "numReviews": 3,
+    "createdAt": "2026-12-24T13:43:04.070Z"
+  }
+}
+]
